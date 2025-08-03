@@ -1,0 +1,107 @@
+# Prompt para Geração de Agenda de Montador de Móveis
+
+## Comando Principal
+Crie uma agenda semanal completa para um montador de móveis profissional, incluindo todos os detalhes necessários para organização e planejamento do trabalho.
+
+## Especificações Detalhadas
+
+### 1. Estrutura da Agenda
+- **Período**: Agenda de 7 dias (segunda a domingo)
+- **Horário de funcionamento**: 8h às 18h (com 1h de almoço)
+- **Formato**: Tabela organizada por dia/horário
+
+### 2. Informações Obrigatórias para Cada Serviço
+- **Cliente**: Nome completo e telefone
+- **Endereço**: Completo com CEP
+- **Tipo de móvel**: Especificação detalhada
+- **Tempo estimado**: Duração prevista da montagem
+- **Horário**: Início e fim do serviço
+- **Valor do serviço**: Preço acordado
+- **Observações**: Detalhes especiais, ferramentas extras, etc.
+
+### 3. Tipos de Móveis e Tempos Base
+Inclua na agenda uma variedade dos seguintes móveis com seus respectivos tempos estimados:
+
+**MÓVEIS DE QUARTO:**
+- Cama de solteiro: 45-60 minutos
+- Cama de casal: 60-90 minutos
+- Guarda-roupa 2 portas: 2-3 horas
+- Guarda-roupa 3+ portas: 3-5 horas
+- Cômoda: 1-1.5 horas
+- Criado-mudo: 30-45 minutos
+- Penteadeira: 1-2 horas
+
+**MÓVEIS DE SALA:**
+- Rack/Painel TV: 1-2 horas
+- Estante/Biblioteca: 2-4 horas
+- Mesa de centro: 30-60 minutos
+- Aparador: 1-2 horas
+- Sofá modular: 1-3 horas
+
+**MÓVEIS DE COZINHA:**
+- Balcão/Gabinete: 2-4 horas
+- Armário suspenso: 1-2 horas
+- Mesa com cadeiras: 1-2 horas
+- Fruteira/Carrinho: 45-60 minutos
+
+**MÓVEIS DE ESCRITÓRIO:**
+- Mesa de computador: 1-1.5 horas
+- Cadeira giratória: 30-45 minutos
+- Estante para livros: 1.5-3 horas
+- Arquivo/Gaveteiro: 1-2 horas
+
+**MÓVEIS INFANTIS:**
+- Berço: 1.5-2.5 horas
+- Cômoda com trocador: 2-3 horas
+- Mesa de estudos: 1-1.5 horas
+
+### 4. Fatores de Complexidade
+Considere os seguintes fatores que podem aumentar o tempo:
+- **+30min**: Móveis com gavetas deslizantes
+- **+20min**: Móveis com portas de vidro
+- **+15min**: Móveis com espelhos
+- **+45min**: Móveis modulares/planejados
+- **+1h**: Primeira montagem de marca desconhecida
+
+### 5. Estrutura do Dia de Trabalho
+Para cada dia, organize:
+- **8h-12h**: Período matutino (1-2 serviços)
+- **12h-13h**: Almoço
+- **13h-18h**: Período vespertino (1-3 serviços)
+- **Tempo de deslocamento**: 15-30min entre clientes
+
+### 6. Informações Adicionais a Incluir
+- **Resumo diário**: Total de horas trabalhadas e faturamento
+- **Lista de ferramentas**: Específicas para cada tipo de móvel
+- **Observações especiais**: Acesso, elevador, materiais extras
+- **Status de pagamento**: À vista, cartão, PIX, etc.
+- **Avaliação de dificuldade**: Fácil, Médio, Difícil
+
+### 7. Formato de Saída Desejado
+Apresente a agenda em formato de tabela clara e legível, com:
+- Cores diferentes para tipos de móveis
+- Destaque para serviços urgentes
+- Indicação de clientes novos vs. recorrentes
+- Espaço para anotações manuais
+
+### 8. Exemplo de Entrada para um Serviço
+```
+Cliente: João Silva - (11) 99999-9999
+Endereço: Rua das Flores, 123, Apto 45 - Jardim Europa - CEP: 12345-678
+Móvel: Guarda-roupa 6 portas com gavetas e espelho
+Tempo estimado: 4h30min
+Horário: 8h00 - 12h30
+Valor: R$ 180,00
+Observações: Prédio com elevador, cliente fornece água/café
+Dificuldade: Médio
+Pagamento: PIX na entrega
+```
+
+## Instruções Finais
+- Crie uma agenda realista e balanceada
+- Varie os tipos de móveis ao longo da semana
+- Considere tempo de deslocamento entre clientes
+- Inclua pelo menos um horário livre por dia para emergências
+- Mantenha um faturamento equilibrado durante a semana
+- Use nomes fictícios brasileiros realistas
+- Inclua endereços de diferentes bairros da cidade
